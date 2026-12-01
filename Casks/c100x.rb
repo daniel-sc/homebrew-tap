@@ -1,6 +1,6 @@
 cask "c100x" do
-  version "0.3.1"
-  sha256 "26f0215f1d8e0c717df58cfb0c3e6f76a84f93fa5fb357d054d9eeb5831d2ae8"
+  version "0.4.0"
+  sha256 "971b7cd02ab2c9601458570181d591656e34296a4aca5e1da2e767a3f1dd43ba"
 
   url "https://github.com/daniel-sc/bticino-c100x-firmware-tools/releases/download/v#{version}/c100x-v#{version}-macos-arm64.dmg"
   name "C100X"
